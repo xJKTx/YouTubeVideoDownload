@@ -1,6 +1,6 @@
 # YouTubeVideoDownload
 YouTube Video Download Application
 
-*** Notice ***
+** Notice **
 
 Only download videos that you have permission to download
